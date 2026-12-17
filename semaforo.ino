@@ -1,5 +1,5 @@
 const int PIN_LED = 2;
-const int INTERVALO_MS = 500;
+const int INTERVALO_MS = 300;
 
 void setup() {
   pinMode(PIN_LED, OUTPUT);
