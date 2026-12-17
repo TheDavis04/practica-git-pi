@@ -1,5 +1,5 @@
 const int PIN_LED = 2;
-const int INTERVALO_MS = 1000;
+const int INTERVALO_MS = 500;
 
 void setup() {
   pinMode(PIN_LED, OUTPUT);
@@ -11,4 +11,5 @@ void loop() {
   delay(INTERVALO_MS);
   digitalWrite(PIN_LED, LOW);
   delay(INTERVALO_MS);
+  Serial.println("Parpadeo ejecutado");
 }
