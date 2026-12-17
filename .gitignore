@@ -1,0 +1,8 @@
+# Binarios y carpeta de compilación
+*.hex
+*.elf
+*.bin
+build/
+# Credenciales locales
+secrets.h
+*.env
